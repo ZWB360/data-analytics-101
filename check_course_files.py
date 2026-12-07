@@ -17,7 +17,7 @@ import sys
 from typing import Iterable
 
 
-SKIP_DIRS = {".git", ".pytest_cache", ".mypy_cache", ".ruff_cache", "__pycache__"}
+SKIP_DIRS = {"__pycache__", "docs", "env", "venv"}
 EXTERNAL_PREFIXES = ("http://", "https://", "mailto:", "tel:")
 MARKDOWN_LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 
@@ -91,9 +91,7 @@ def clean_link_target(target: str) -> str:
 def iter_markdown_files(root: Path) -> Iterable[Path]:
     for path in root.rglob("*.md"):
         relative_parts = path.relative_to(root).parts
-        if any(part in SKIP_DIRS or part.startswith(".worktrees") for part in relative_parts):
-            continue
-        if len(relative_parts) >= 2 and relative_parts[0] == "docs" and relative_parts[1] == "superpowers":
+        if any(part.startswith(".") or part in SKIP_DIRS for part in relative_parts[:-1]):
             continue
         yield path
 

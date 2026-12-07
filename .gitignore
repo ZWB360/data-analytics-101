@@ -20,10 +20,6 @@ env/
 Thumbs.db
 desktop.ini
 
-# Local worktrees
-.worktrees/
-worktrees/
-
 # Learner-generated exercise outputs
 05-visualization/exercise_outputs/
 04-databases-and-sql/solutions/python_sql_revenue_by_category.png
