@@ -51,7 +51,7 @@ After completing the lessons, test your skills with the [Exercises](lesson_05_ex
 
 - Completed Module 2 (so you understand what filtering, sorting, and aggregating mean)
 - Python 3 installed (from Module 1)
-- pandas installed: `pip install pandas`
+- pandas installed: `python -m pip install pandas`
 
 ---
 

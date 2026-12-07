@@ -10,7 +10,7 @@
 #   3. Scroll to "API" section and click "Create New Token"
 #   4. This downloads a file called kaggle.json
 #   5. Move kaggle.json to: C:\Users\<YourName>\.kaggle\kaggle.json
-#   6. Install the kaggle package: pip install kaggle
+#   6. Install the kaggle package: python -m pip install kaggle
 #
 # Usage:
 #   python 03_download_kaggle_dataset.py
@@ -30,7 +30,7 @@ def check_kaggle_setup():
         import kaggle  # noqa: F401
     except ImportError:
         print("The 'kaggle' package is not installed.")
-        print("Install it by running:  pip install kaggle")
+        print("Install it by running:  python -m pip install kaggle")
         print()
         return False
 

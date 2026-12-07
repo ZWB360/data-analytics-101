@@ -12,29 +12,44 @@ Python is one of the most popular languages for data analytics because it is rel
 
 1. Open your web browser (Edge, Chrome, Firefox whichever you use).
 2. Go to **[https://www.python.org/downloads/](https://www.python.org/downloads/)**
-3. You will see a big yellow button that says something like **"Download Python 3.x.x"** (the numbers will vary that is fine, just make sure it starts with 3). Click that button.
-4. A file will download. It will be called something like `python-3.x.x-amd64.exe`. Wait for the download to finish.
+3. You may see a button for the **Python install manager** or a button that says something like **"Download Python 3.x.x"**. Either one is fine. The numbers will vary, and that is okay.
+4. A file will download. It may be called something like `python-manager-...msix` or `python-3.x.x-amd64.exe`. Wait for the download to finish.
 
 ---
 
 ## Step 2: Run the Installer
 
 1. Open the downloaded file. You can usually find it in your **Downloads** folder, or click the download notification at the bottom of your browser.
-2. An installer window will appear.
+2. An installer window will appear. Python's Windows installer has changed over time, so your screen may not match these words exactly.
 
-### THIS IS THE MOST IMPORTANT STEP:
+### If You See the New Python Install Manager
 
-At the bottom of the installer window, you will see a checkbox that says:
+If the window says **Python install manager** or has a simple **Install** button:
+
+1. Click **Install**.
+2. Wait for the install to finish.
+3. You may **not** see a checkbox for PATH. That is okay. The newer install manager sets up the `python` and `py` commands a different way.
+4. If it asks to install the latest Python runtime or Python 3, choose **Install** or **Yes**. If the first `python --version` command later starts an install, let it finish and then run the command again.
+
+### If You See the Older Python Installer
+
+If the window shows **Install Now** and **Customize installation**, look near the bottom of that first installer window.
+
+If you see a checkbox that says:
 
 > **"Add python.exe to PATH"**
 
 **CHECK THIS BOX.** Put a checkmark in it before you do anything else.
 
+If you do not see this checkbox, do not panic. You are probably using the newer install manager described above.
+
 #### What does "Add to PATH" mean?
 
-Your computer has a list of places it looks when you type a command. This list is called the PATH. If Python is not on that list, your computer will not know where to find it when you type `python`, and you will get an error. Checking this box puts Python on that list automatically. If you skip this step, things will break later and it is annoying to fix.
+Your computer has a list of places it looks when you type a command. This list is called the PATH. If Python is not on that list, your computer may not know where to find it when you type `python`, and you may get an error.
 
-3. Now click **"Install Now"** (the top option). You do not need to customize anything.
+The older installer uses a checkbox to add Python to PATH. The newer Python install manager may not show that checkbox because it uses Windows app shortcuts instead.
+
+3. If you are using the older installer, click **"Install Now"** (the top option). You do not need to customize anything.
 4. Wait for the installation to finish. You will see a progress bar. This usually takes a minute or two.
 5. When it says "Setup was successful", click **Close**.
 
@@ -60,7 +75,17 @@ Python 3.12.4
 
 The exact numbers may differ, and that is perfectly fine. What matters is that you see a version number starting with 3.
 
-**If you see an error instead**, like "python is not recognized", check the [common_errors.md](common_errors.md) troubleshooting guide.
+If the command starts installing Python the first time you run it, let that finish, then run `python --version` again.
+
+**If you see an error instead**, like "python is not recognized", try this:
+
+```
+py --version
+```
+
+If `py --version` works but `python --version` does not, use `py` anywhere this course says `python`. For example, use `py hello.py` instead of `python hello.py`.
+
+If neither command works, check the [common_errors.md](common_errors.md) troubleshooting guide.
 
 ---
 
@@ -73,10 +98,16 @@ We will install these packages using a tool called **pip**. Think of pip as an *
 In your Command Prompt (the same window from Step 3), type the following command and press Enter:
 
 ```
-pip install pandas matplotlib seaborn openpyxl
+python -m pip install pandas matplotlib seaborn openpyxl
 ```
 
 Wait for it to finish. You will see a lot of text scrolling by that is normal. It is downloading and setting up each package. This may take a few minutes depending on your internet speed.
+
+If you are using `py` instead of `python`, type this version instead:
+
+```
+py -m pip install pandas matplotlib seaborn openpyxl
+```
 
 Here is what each package does:
 
@@ -92,7 +123,7 @@ Here is what each package does:
 As you work through this course, you may see a file called `requirements.txt` in some folders. This is a file that lists all the packages needed for that section. Instead of typing each package name, you can install everything at once with:
 
 ```
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 This tells pip: "read the file called requirements.txt and install everything listed in it." You will see this approach used frequently in real-world projects.
@@ -108,6 +139,12 @@ python -c "import pandas; print(pandas.__version__)"
 ```
 
 If you see a version number (like `2.2.1`), everything is working. If you see an error that says "No module named pandas", check the [common_errors.md](common_errors.md) troubleshooting guide.
+
+If you are using `py` instead of `python`, type:
+
+```
+py -c "import pandas; print(pandas.__version__)"
+```
 
 ---
 

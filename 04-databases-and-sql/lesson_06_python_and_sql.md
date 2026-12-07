@@ -15,7 +15,7 @@ This is one of the most common workflows for data analysts:
 To connect Python to SQL Server, you need the `pyodbc` library:
 
 ```bash
-pip install pyodbc
+python -m pip install pyodbc
 ```
 
 ### The Connection String
@@ -126,7 +126,7 @@ print(salary_stats)
 You can save a pandas DataFrame as a new SQL Server table using `to_sql()`. This requires the `sqlalchemy` library:
 
 ```bash
-pip install sqlalchemy
+python -m pip install sqlalchemy
 ```
 
 ```python

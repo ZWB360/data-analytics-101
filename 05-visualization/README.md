@@ -59,7 +59,7 @@ After completing all lessons, head to [Exercises](lesson_10_exercises.md) for pr
 ## Prerequisites
 
 - Completed Modules 2-3 (you need to understand the data and basic pandas)
-- Python libraries installed: `pip install matplotlib seaborn pandas`
+- Python libraries installed: `python -m pip install matplotlib seaborn pandas`
 - Tableau Public installed (from Module 1)
 
 ## A Quick Note

@@ -10,33 +10,11 @@ This page covers the most common errors you will encounter in Module 0 and how t
 
 **When does this happen?** When you type `python --version` or `python hello.py` in the Command Prompt or terminal.
 
-**What it means:** Your computer does not know where to find Python. This is a **PATH issue**. Remember the "Add python.exe to PATH" checkbox during installation? If that was not checked, Python is installed on your computer, but the system does not know where to look for it.
+**What it means:** Your computer does not know where to find Python. This can be a **PATH issue**, or it can mean the newer Python install manager shortcuts are not turned on.
 
 **How to fix it:**
 
-### Option A: Reinstall Python (easiest)
-
-1. Go to **[https://www.python.org/downloads/](https://www.python.org/downloads/)** and download Python again.
-2. Run the installer. This time, make absolutely sure you check **"Add python.exe to PATH"** at the bottom of the first screen.
-3. Click **"Install Now"**.
-4. Close any open Command Prompt or terminal windows (the fix will not apply to windows that were already open).
-5. Open a new Command Prompt and try `python --version` again.
-
-### Option B: Add Python to PATH manually
-
-1. Press the **Windows key** and type **"environment variables"**.
-2. Click **"Edit the system environment variables"**.
-3. In the window that appears, click the **"Environment Variables..."** button at the bottom.
-4. In the top section ("User variables"), find the variable called **Path** and double-click it.
-5. Click **"New"** and add the path where Python was installed. This is usually:
-   - `C:\Users\YourUsername\AppData\Local\Programs\Python\Python312\`
-   - `C:\Users\YourUsername\AppData\Local\Programs\Python\Python312\Scripts\`
-   (Replace "YourUsername" with your actual Windows username, and "Python312" with your actual Python version folder.)
-6. Click **OK** on all the windows to save.
-7. Close any open Command Prompt or terminal windows and open a new one.
-8. Try `python --version` again.
-
-### Option C: Try `py` instead of `python`
+### Option A: Try `py` instead of `python`
 
 On some Windows installations, Python registers itself as `py` instead of `python`. Try typing:
 
@@ -45,6 +23,60 @@ py --version
 ```
 
 If that works, use `py` wherever this course says `python`. For example: `py hello.py` instead of `python hello.py`.
+
+### Option B: Refresh the Python install manager shortcuts
+
+If you installed the newer Python install manager and never saw a PATH checkbox:
+
+1. Press the **Windows key** and type **Manage app execution aliases**.
+2. Open **Manage app execution aliases**.
+3. Look for entries related to **Python (default)**, **Python install manager**, `python.exe`, or `py.exe`.
+4. Make sure the Python entries are turned **On**. If they already are, turn them off and back on.
+5. Close any open Command Prompt, PowerShell, or VS Code terminal windows.
+6. Open a new Command Prompt and try `python --version` and `py --version` again.
+
+### Option C: Reinstall Python
+
+1. Go to **[https://www.python.org/downloads/](https://www.python.org/downloads/)** and download Python again.
+2. Run the installer.
+3. If you see the newer **Python install manager**, click **Install**. It is okay if there is no PATH checkbox.
+4. If you see the older installer with **Install Now** and **Customize installation**, make sure you check **"Add python.exe to PATH"** at the bottom of the first screen.
+5. Click **"Install Now"** if you are using the older installer.
+6. Close any open Command Prompt or terminal windows (the fix will not apply to windows that were already open).
+7. Open a new Command Prompt and try `python --version` again.
+
+### Option D: Add Python to PATH manually
+
+Use this only if you installed with the older Python installer and the options above did not work.
+
+1. Press the **Windows key** and type **"environment variables"**.
+2. Click **"Edit the system environment variables"**.
+3. In the window that appears, click the **"Environment Variables..."** button at the bottom.
+4. In the top section ("User variables"), find the variable called **Path** and double-click it.
+5. Click **"New"** and add the path where Python was installed. This is usually:
+   - `C:\Users\YourUsername\AppData\Local\Programs\Python\Python314\`
+   - `C:\Users\YourUsername\AppData\Local\Programs\Python\Python314\Scripts\`
+   (Replace "YourUsername" with your actual Windows username, and "Python314" with your actual Python version folder.)
+6. Click **OK** on all the windows to save.
+7. Close any open Command Prompt or terminal windows and open a new one.
+8. Try `python --version` again.
+
+### Option E: Check the WindowsApps shortcut folder
+
+Use this if you installed the newer Python install manager and both `python` and `py` still fail.
+
+1. Press the **Windows key** and type **"environment variables"**.
+2. Click **"Edit the system environment variables"**.
+3. Click **"Environment Variables..."**.
+4. In the top section ("User variables"), double-click **Path**.
+5. Look for this entry:
+
+```
+%UserProfile%\AppData\Local\Microsoft\WindowsApps
+```
+
+6. If it is missing, click **New** and add it.
+7. Click **OK** on all the windows, then open a new Command Prompt and try `python --version` again.
 
 ---
 
@@ -70,9 +102,15 @@ This tells Python to run pip directly, bypassing the PATH issue. You can use thi
 python -m pip install pandas matplotlib seaborn openpyxl
 ```
 
+If you are using `py` instead of `python`, use:
+
+```
+py -m pip install pandas matplotlib seaborn openpyxl
+```
+
 ### Option B: Fix the PATH
 
-Follow the same PATH fix described in the Python section above. The `Scripts` folder (which contains pip) needs to be in your PATH. If you reinstall Python with the "Add to PATH" checkbox checked, pip should work automatically.
+Follow the same PATH or app execution alias fixes described in the Python section above. The older installer uses a `Scripts` folder for pip. The newer Python install manager may not create every package command shortcut right away, so `python -m pip` is the safest pattern.
 
 ---
 
@@ -94,7 +132,7 @@ Follow the same PATH fix described in the Python section above. The `Scripts` fo
 For pip specifically, you can also try adding `--user` to the end of the command:
 
 ```
-pip install pandas --user
+python -m pip install pandas --user
 ```
 
 This installs the package just for your user account, which does not require administrator access.
@@ -116,19 +154,19 @@ ModuleNotFoundError: No module named 'pandas'
 Open a Command Prompt or terminal and run:
 
 ```
-pip install pandas
+python -m pip install pandas
 ```
 
 Replace `pandas` with whichever package is missing. Or install all the ones you need at once:
 
 ```
-pip install pandas matplotlib seaborn openpyxl
-```
-
-If pip is not recognized, use:
-
-```
 python -m pip install pandas matplotlib seaborn openpyxl
+```
+
+If you are using `py` instead of `python`, use:
+
+```
+py -m pip install pandas matplotlib seaborn openpyxl
 ```
 
 ---

@@ -97,7 +97,7 @@ Every complex program, every data analysis, every app on your phone they all sta
 If you are curious about what went on behind the scenes:
 
 1. You typed `python hello.py` and pressed Enter.
-2. Your computer found the Python program you installed earlier (this is why the PATH setting was so important).
+2. Your computer found the Python program you installed earlier (this is why the setup check in the Python lesson was so important).
 3. Python opened the file `hello.py` and read its contents.
 4. The file contains one instruction: `print("Hello, Data World!")`
 5. `print()` is a Python command that means "display this text on the screen."

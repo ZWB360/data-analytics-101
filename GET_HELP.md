@@ -71,7 +71,7 @@ py --version
 py check_setup.py
 ```
 
-5. If neither works, go back to `01-setting-up/01_install_python.md` and reinstall Python. Make sure to check **Add python.exe to PATH** during installation.
+5. If neither works, go back to `01-setting-up/01_install_python.md` and reinstall Python. If you see the older installer, check **Add python.exe to PATH**. If you see the newer Python install manager and there is no PATH checkbox, that is okay.
 
 ## If You See File Not Found
 

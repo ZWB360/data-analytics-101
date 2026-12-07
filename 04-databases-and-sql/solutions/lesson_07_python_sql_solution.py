@@ -48,14 +48,14 @@ def load_dependencies():
         import pyodbc
     except ImportError:
         print("The 'pyodbc' package is not installed.")
-        print("Install it by running:  pip install pyodbc")
+        print("Install it by running:  python -m pip install pyodbc")
         return None
 
     try:
         import pandas as pd
     except ImportError:
         print("The 'pandas' package is not installed.")
-        print("Install it by running:  pip install pandas")
+        print("Install it by running:  python -m pip install pandas")
         return None
 
     try:
@@ -65,7 +65,7 @@ def load_dependencies():
         import matplotlib.pyplot as plt
     except ImportError:
         print("The 'matplotlib' package is not installed.")
-        print("Install it by running:  pip install matplotlib")
+        print("Install it by running:  python -m pip install matplotlib")
         return None
 
     return pyodbc, pd, plt

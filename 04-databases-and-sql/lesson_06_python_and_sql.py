@@ -7,7 +7,7 @@
 # Prerequisites:
 #   1. SQL Server running with the DataAnalytics101 database
 #      (run 00_setup_database.sql in VS Code first Ctrl+Shift+E)
-#   2. pip install pyodbc pandas
+#   2. python -m pip install pyodbc pandas
 #
 # If SQL Server is not running, this script will show an error.
 # That is expected it requires a live database connection.
@@ -19,7 +19,7 @@ try:
     import pyodbc
 except ImportError:
     print("The 'pyodbc' package is not installed.")
-    print("Install it by running:  pip install pyodbc")
+    print("Install it by running:  python -m pip install pyodbc")
     sys.exit(1)
 
 import pandas as pd
