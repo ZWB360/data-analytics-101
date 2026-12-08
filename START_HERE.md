@@ -42,7 +42,7 @@ Start with these steps:
 2. Read the main `README.md`.
 3. Open `progress_tracker.md` so you can check off your progress.
 4. Complete Module 0.
-5. Complete Module 1.
+5. Complete Module 1 (Python and VS Code only — SQL Server and Tableau Public install later, right when Modules 4 and 5 use them).
 6. After installing Python and the required packages, run this command from the main course folder:
 
 ```bash
@@ -76,7 +76,7 @@ For supported exercises, use this order:
 3. Compare your result to the expected output.
 4. Open the full solution only after you have tried.
 
-Module 3 is the first module with this full support ladder.
+Modules 2 through 6 include this full support ladder.
 
 ## When You Get Stuck
 

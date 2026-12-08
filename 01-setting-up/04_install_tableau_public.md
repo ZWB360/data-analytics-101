@@ -1,5 +1,7 @@
 # Installing Tableau Public
 
+> **When to use this guide:** You do not need Tableau Public during Module 1. Follow this guide when you reach **Part 2** of [Module 5: Visualization](../05-visualization/README.md).
+
 ## What is Tableau Public?
 
 Tableau Public is the **free version** of Tableau. It has the same powerful visualization features as the paid version, with one key difference: all work you save is published publicly to the Tableau Public website. This is actually a benefit for learners it builds your portfolio automatically.
@@ -74,6 +76,10 @@ For learning, Tableau Public has everything you need.
 
 ## Next Steps
 
-You will not use Tableau until Module 5. For now, head back to the [Module 1 README](README.md) and follow the "After Installing" steps to verify your setup.
+Tableau Public is installed and ready to use. Before opening Tableau, make sure you have generated the Tableau-ready CSV files from the main course folder:
 
-Next up: [Running Your First Script](05_running_your_first_script.md)
+```bash
+python 05-visualization/lesson_05_prepare_data_for_tableau.py
+```
+
+Next up: [Lesson 5: Connecting to Data in Tableau](../05-visualization/lesson_05_tableau_connect_data.md)

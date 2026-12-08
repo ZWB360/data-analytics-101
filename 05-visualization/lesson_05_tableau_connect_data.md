@@ -1,5 +1,7 @@
 # Lesson 1: Connecting to Your Data
 
+> **Before you start:** If you have not installed Tableau Public yet, follow the [Install Tableau Public guide](../01-setting-up/04_install_tableau_public.md) first. Also make sure you have run `python 05-visualization/lesson_05_prepare_data_for_tableau.py` from the main course folder so `data/tableau_ready/` is ready.
+
 ## The Start Page
 
 When you open Tableau Public, you see the **Start** page. The left side has a "Connect" section this is where you tell Tableau where your data is.

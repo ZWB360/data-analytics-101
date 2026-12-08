@@ -129,6 +129,8 @@ Changing code and re-running it to see what happens is how programmers learn. Do
 
 ## Next Steps
 
-You have now confirmed that Python works on your computer and you know how to run a script. If you have already installed everything from the table in the [Module 1 README](README.md), you are ready to start learning.
+You have now confirmed that Python works on your computer and you know how to run a script. As a final quick check for Module 1, return to the main `data-analytics-101` folder in your terminal (`cd ..`) and run `python check_setup.py`.
+
+You do not need SQL Server or Tableau Public yet — Modules 4 and 5 will guide you through installing them right when you need them.
 
 Next up: [Module 2: Spreadsheets](../02-spreadsheets/) your first hands-on work with data.

@@ -24,9 +24,6 @@ Use this checklist to track your progress. In VS Code, you can edit this file an
 - [ ] Installed Python.
 - [ ] Installed VS Code.
 - [ ] Installed the VS Code Python extension.
-- [ ] Installed the VS Code SQL Server extension.
-- [ ] Installed SQL Server Express.
-- [ ] Installed Tableau Public.
 - [ ] Ran your first script.
 - [ ] Reviewed common errors.
 - [ ] Ran `python check_setup.py`.
@@ -59,6 +56,8 @@ Use this checklist to track your progress. In VS Code, you can edit this file an
 ## Module 4: Databases And SQL
 
 - [ ] Read the Module 4 README.
+- [ ] Installed SQL Server Express.
+- [ ] Installed the VS Code SQL Server extension and connected VS Code.
 - [ ] Ran the database setup script.
 - [ ] Completed Lesson 1: SELECT and FROM.
 - [ ] Completed Lesson 2: WHERE and ORDER BY.
@@ -78,6 +77,7 @@ Use this checklist to track your progress. In VS Code, you can edit this file an
 - [ ] Completed matplotlib line charts.
 - [ ] Completed pie and scatter charts.
 - [ ] Completed styling and polish.
+- [ ] Installed Tableau Public.
 - [ ] Prepared data for Tableau.
 - [ ] Connected Tableau to data.
 - [ ] Built a first Tableau chart.

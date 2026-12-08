@@ -1,5 +1,7 @@
 # Installing SQL Server
 
+> **When to use this guide:** You do not need SQL Server during Module 1. Follow this guide when you start [Module 4: Databases & SQL](../04-databases-and-sql/README.md).
+
 ## What Is a Database?
 
 A database is an **organized filing cabinet for data that lives on your computer** (or on a server somewhere). Instead of storing data in a bunch of separate spreadsheets scattered across your desktop, a database keeps everything in one place, organized into tables, and makes it fast to search and retrieve exactly what you need.
@@ -20,7 +22,7 @@ We will install the **free** version called SQL Server Express. It has everythin
 
 ## How Will You Write SQL?
 
-You already installed VS Code for writing Python. The good news: **VS Code can also run SQL queries.** You installed the SQL Server (mssql) extension in the previous step ([Install VS Code](02_install_vscode.md)), which gives VS Code the ability to connect to SQL Server and run queries all without leaving the editor.
+You already installed VS Code for writing Python in Module 1. The good news: **VS Code can also run SQL queries.** In Part 2 below, you will add Microsoft's **SQL Server (mssql)** extension to VS Code so you can connect to SQL Server and run queries without leaving the editor.
 
 This means VS Code is your **single workspace** for both Python and SQL throughout this course. No need to switch between different applications.
 
@@ -58,11 +60,15 @@ This means VS Code is your **single workspace** for both Python and SQL througho
 
 ## Part 2: Connect VS Code to Your SQL Server
 
-Now let's make sure everything is working by connecting VS Code to the SQL Server you just installed.
+Now let's add the SQL Server extension to VS Code and verify your connection.
 
-### Step 1: Open VS Code
+### Step 1: Open VS Code and Install the SQL Server Extension
 
-If it is not already open, press the Windows key, type **Visual Studio Code**, and press Enter.
+1. Open VS Code (press the Windows key, type **Visual Studio Code**, and press Enter).
+2. Open the **Extensions** panel (click the four-squares icon on the left sidebar, or press **Ctrl+Shift+X**).
+3. In the search box, type: **SQL Server (mssql)**
+4. Click **"SQL Server (mssql)"** by **Microsoft**, then click **Install**.
+5. Wait a few seconds for it to finish installing.
 
 ### Step 2: Create a Connection Profile
 
@@ -137,13 +143,11 @@ If you are still stuck, check [common_errors.md](common_errors.md) for more help
 
 ## You Are Done With This Step!
 
-You now have SQL Server installed and connected to VS Code. Combined with the Python extension you installed earlier, VS Code is now your single workspace for:
+You now have SQL Server installed and connected to VS Code. Combined with the Python extension you installed in Module 1, VS Code is now your single workspace for:
 
 - **Python** scripts (Modules 3, 5, 6, 7)
 - **SQL** queries (Module 4)
 
-That is everything you need. In the next step, we will install Tableau Public for interactive dashboards.
+*(Tip: If SQL Server refuses to connect on the very first try, restarting your computer often fixes it.)*
 
-Before you move on, take a quick look at [common_errors.md](common_errors.md) so you know where to go if anything goes wrong later.
-
-Next up: [Install Tableau Public](04_install_tableau_public.md)
+Next up: Return to [Module 4: Databases & SQL](../04-databases-and-sql/README.md) and run `00_setup_database.sql` to create your practice tables.

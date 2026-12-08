@@ -36,6 +36,8 @@ Most analysts use both. Code for analysis, Tableau for presentation.
 
 ### Part 2: Interactive Dashboards (Tableau Public)
 
+Before starting Lesson 5, install Tableau Public using the [Install Tableau Public guide](../01-setting-up/04_install_tableau_public.md) (about 5-10 minutes) and run the data preparation script below.
+
 | Lesson | Topic | File |
 |--------|-------|------|
 | 5 | [Connecting to Data](lesson_05_tableau_connect_data.md) | `.md` |
@@ -60,7 +62,7 @@ After completing all lessons, head to [Exercises](lesson_10_exercises.md) for pr
 
 - Completed Modules 2-3 (you need to understand the data and basic pandas)
 - Python libraries installed: `python -m pip install matplotlib seaborn pandas`
-- Tableau Public installed (from Module 1)
+- For Part 2: [Install Tableau Public](../01-setting-up/04_install_tableau_public.md) (you do not need it for Part 1)
 
 ## A Quick Note
 

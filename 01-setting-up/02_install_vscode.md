@@ -62,19 +62,7 @@ This extension gives you:
 - The ability to run Python files directly from VS Code
 - Helpful suggestions as you type
 
----
-
-## Step 3b: Install the SQL Server Extension
-
-Later in this course (Module 4), you will write SQL queries to talk to databases. Instead of using a separate application for SQL, we will install an extension that lets you **write and run SQL directly in VS Code** the same place you write Python.
-
-1. Open the **Extensions** panel again (click the puzzle piece icon or press **Ctrl+Shift+X**).
-2. In the search box, type: **SQL Server (mssql)**
-3. Look for **"SQL Server (mssql)"** by **Microsoft**. Click on it.
-4. Click the blue **Install** button.
-5. Wait a few seconds for it to install.
-
-You will not use this extension until Module 4, but installing it now means your setup is complete. When you get to Module 4, the [Install SQL Server](03_install_sql_server.md) guide will walk you through connecting VS Code to your database.
+*(Later, at the start of Module 4, you will also add Microsoft's **SQL Server (mssql)** extension when you set up SQL Server. You do not need it yet.)*
 
 ---
 
@@ -130,13 +118,12 @@ Here is a summary of the keyboard shortcuts you just learned:
 
 ## What You Just Installed
 
-VS Code is now set up with two extensions:
+VS Code is now set up for reading lessons and running Python:
 
 | Extension | What It Does | When You Use It |
 |-----------|-------------|-----------------|
-| **Python** | Write and run `.py` files | Modules 3, 5, 6, 7 |
-| **SQL Server (mssql)** | Write and run `.sql` files | Module 4 |
+| **Python** | Write and run `.py` files | Modules 1, 3, 5, 6, 7 |
 
-You now have a proper code editor that handles both Python and SQL, and you know how to open folders and use the terminal. Time to put it to use.
+You now have a proper code editor, and you know how to open folders and use the terminal. Time to put it to use.
 
 Next up: [Running Your First Script](05_running_your_first_script.md)

@@ -1,5 +1,5 @@
 -- ============================================================
--- Module 3: Setup Script
+-- Module 4: Setup Script
 -- ============================================================
 -- This script creates the DataAnalytics101 database and three
 -- practice tables: Sales, Employees, and Customers.

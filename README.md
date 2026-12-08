@@ -70,7 +70,7 @@ Every README links to the next module at the bottom, so you always know where to
 | Module | What You Will Learn | Time Estimate |
 |--------|-------------------|---------------|
 | [Module 0: What Is Data Analytics](00-what-is-data-analytics/) | Concepts, tools overview, career paths | 30-45 min |
-| [Module 1: Setting Up](01-setting-up/) | Install Python, VS Code, SQL Server, Tableau | 1-2 hours |
+| [Module 1: Setting Up](01-setting-up/) | Install Python and VS Code (SQL Server and Tableau install later when needed) | 20-30 min |
 | [Module 2: Spreadsheets](02-spreadsheets/) | Excel: formulas, sorting, pivot tables, charts | 2-3 hours |
 | [Module 3: Data Analysis](03-data-analysis/) | Python + pandas: load, filter, aggregate, clean | 3-4 hours |
 | [Module 4: Databases & SQL](04-databases-and-sql/) | T-SQL: queries, joins, aggregations, Python+SQL | 4-5 hours |
@@ -82,13 +82,14 @@ There are also [cheatsheets](cheatsheets/) you can print out and keep nearby as 
 
 ## Where You Will Work
 
-After Module 1, you will have a few tools installed. Here is when you use each one:
+As you progress through the course, you will use a few tools — installing each one right when you need it:
 
 | Tool | What It Is | When You Use It |
 |------|-----------|-----------------|
-| **VS Code** | Code editor (your home base) | Python scripts, SQL queries, reading lessons, terminal |
+| **VS Code** | Code editor (your home base, installed in Module 1) | Python scripts, SQL queries, reading lessons, terminal |
 | **Excel** | Spreadsheet application | Module 2 (spreadsheets) |
-| **Tableau Public** | Dashboard builder | Module 5 Part 2 (interactive dashboards) |
+| **SQL Server Express** | Local database engine (installed at the start of Module 4) | Module 4 (databases and SQL) |
+| **Tableau Public** | Dashboard builder (installed at the start of Module 5, Part 2) | Module 5 Part 2 (interactive dashboards) |
 
 **VS Code is where you spend most of your time.** You write Python there, you write SQL there, and you can even read the lesson files there. The only times you leave VS Code are for Excel and Tableau, which are point-and-click tools with their own windows.
 
