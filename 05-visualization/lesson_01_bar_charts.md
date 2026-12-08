@@ -76,12 +76,20 @@ Here are the most useful things you can customize:
 
 ## Try It Yourself
 
-Run the script `lesson_01_bar_charts.py` in this folder. It will:
+Run the script from the main course folder:
+
+```bash
+python 05-visualization/lesson_01_bar_charts.py
+```
+
+*(You can also run `python lesson_01_bar_charts.py` from inside `05-visualization/`.)*
+
+It will:
 
 1. Load the sales data
 2. Create a vertical bar chart showing total revenue by region
 3. Create a horizontal bar chart showing the number of sales by product
-4. Save both charts as PNG image files in this folder
+4. Save both charts as PNG image files in `05-visualization/lesson_outputs/`
 
 After running the script, try changing:
 - The `color` to something else (try `"seagreen"`, `"tomato"`, or `"#4C72B0"`)

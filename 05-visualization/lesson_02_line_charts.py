@@ -6,11 +6,18 @@ We'll make a monthly revenue trend and a multi-line chart
 showing revenue by region over time.
 """
 
+from pathlib import Path
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATA_DIR = SCRIPT_DIR.parent / "data"
+OUTPUT_DIR = SCRIPT_DIR / "lesson_outputs"
+OUTPUT_DIR.mkdir(exist_ok=True)
+
 # Load data
-df = pd.read_csv("../data/sales_data.csv")
+df = pd.read_csv(DATA_DIR / "sales_data.csv")
 
 # Convert the date column from text to actual dates
 df["date"] = pd.to_datetime(df["date"])
@@ -38,9 +45,10 @@ plt.xlabel("Month")
 plt.ylabel("Revenue ($)")
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig("line_chart_monthly_revenue.png")
+output_path = OUTPUT_DIR / "line_chart_monthly_revenue.png"
+plt.savefig(output_path)
 plt.show()
-print("Chart saved as line_chart_monthly_revenue.png")
+print(f"Chart saved to {output_path}")
 
 # ---------------------------------------------------------------------------
 # Line chart 2: Revenue by region over time
@@ -70,6 +78,7 @@ plt.ylabel("Revenue ($)")
 plt.legend()  # Shows the color-coded region names
 plt.xticks(rotation=45)
 plt.tight_layout()
-plt.savefig("line_chart_revenue_by_region.png")
+output_path = OUTPUT_DIR / "line_chart_revenue_by_region.png"
+plt.savefig(output_path)
 plt.show()
-print("Chart saved as line_chart_revenue_by_region.png")
+print(f"Chart saved to {output_path}")

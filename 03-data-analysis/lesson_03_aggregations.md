@@ -111,11 +111,13 @@ Don't worry if percentiles and standard deviation sound new. The important ones 
 
 ## Try It Out
 
-Run the script `lesson_03_aggregations.py` to see these examples:
+Run the script `lesson_03_aggregations.py` from the main course folder to see these examples:
 
+```bash
+python 03-data-analysis/lesson_03_aggregations.py
 ```
-python lesson_03_aggregations.py
-```
+
+*(You can also run `python lesson_03_aggregations.py` from inside `03-data-analysis/`.)*
 
 ## Key Takeaways
 

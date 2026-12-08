@@ -127,12 +127,20 @@ A "presentation-ready" chart checklist:
 
 ## Try It Yourself
 
-Run the script `lesson_04_styling.py` in this folder. It will:
+Run the script from the main course folder:
+
+```bash
+python 05-visualization/lesson_04_styling.py
+```
+
+*(You can also run `python lesson_04_styling.py` from inside `05-visualization/`.)*
+
+It will:
 
 1. Create a polished grouped bar chart using seaborn
 2. Create a styled scatter plot with seaborn
 3. Demonstrate color palettes, proper labels, grids, and legends
-4. Save all charts as PNG files
+4. Save all charts as PNG files in `05-visualization/lesson_outputs/`
 
 After running, try:
 - Switching between seaborn styles (`"darkgrid"`, `"white"`, etc.)
@@ -143,6 +151,6 @@ After running, try:
 
 You have completed Part 1 (code-based visualization). Next up is **Part 2: Tableau** where you will build interactive dashboards using drag-and-drop.
 
-Continue to [Lesson 5: Connecting to Data in Tableau](lesson_05_tableau_connect_data.md).
+If you have not installed Tableau Public yet, follow the [Install Tableau Public guide](../01-setting-up/04_install_tableau_public.md) first, then continue to [Lesson 5: Connecting to Data in Tableau](lesson_05_tableau_connect_data.md).
 
 If you want to practice the matplotlib skills first, head to [Exercises](lesson_10_exercises.md) (Part 1).

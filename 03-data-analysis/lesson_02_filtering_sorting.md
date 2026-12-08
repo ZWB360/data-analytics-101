@@ -93,11 +93,13 @@ This is like creating a quick tally or frequency table. The results are sorted f
 
 ## Try It Out
 
-Run the script `lesson_02_filtering_sorting.py` to see these examples in action:
+Run the script `lesson_02_filtering_sorting.py` from the main course folder to see these examples in action:
 
+```bash
+python 03-data-analysis/lesson_02_filtering_sorting.py
 ```
-python lesson_02_filtering_sorting.py
-```
+
+*(You can also run `python lesson_02_filtering_sorting.py` from inside `03-data-analysis/`.)*
 
 ## Key Takeaways
 

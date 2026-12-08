@@ -5,10 +5,15 @@ In this script, you'll learn how to find and fix common data
 problems: missing values, duplicates, and wrong column types.
 """
 
+from pathlib import Path
+
 import pandas as pd
 
+# Build the path relative to this script so it works from any terminal folder
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+
 # Load the sales data
-df = pd.read_csv("../data/sales_data.csv")
+df = pd.read_csv(DATA_DIR / "sales_data.csv")
 
 print(f"Starting with {df.shape[0]} rows and {df.shape[1]} columns")
 print()
@@ -84,7 +89,7 @@ print()
 # -----------------------------------------------
 # Step 5: Save the cleaned data
 # -----------------------------------------------
-output_path = "../data/sales_data_cleaned.csv"
+output_path = DATA_DIR / "sales_data_cleaned.csv"
 df_clean.to_csv(output_path, index=False)
 print(f"Cleaned data saved to {output_path}")
 print(f"Final dataset: {df_clean.shape[0]} rows, {df_clean.shape[1]} columns")

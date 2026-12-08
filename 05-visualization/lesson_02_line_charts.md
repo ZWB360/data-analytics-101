@@ -80,12 +80,20 @@ When you have many dates on the x-axis, the labels can overlap and become unread
 
 ## Try It Yourself
 
-Run the script `lesson_02_line_charts.py` in this folder. It will:
+Run the script from the main course folder:
+
+```bash
+python 05-visualization/lesson_02_line_charts.py
+```
+
+*(You can also run `python lesson_02_line_charts.py` from inside `05-visualization/`.)*
+
+It will:
 
 1. Load the sales data and convert dates
 2. Create a monthly revenue trend line chart
 3. Create a multi-line chart showing revenue by region over time
-4. Save both charts as PNG files
+4. Save both charts as PNG files in `05-visualization/lesson_outputs/`
 
 After running, try:
 - Adding `marker="o"` to the plot calls to see data points

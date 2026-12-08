@@ -5,16 +5,23 @@ This script shows how to make charts look professional using
 seaborn styles, color palettes, and proper labeling.
 """
 
+from pathlib import Path
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATA_DIR = SCRIPT_DIR.parent / "data"
+OUTPUT_DIR = SCRIPT_DIR / "lesson_outputs"
+OUTPUT_DIR.mkdir(exist_ok=True)
 
 # Set the seaborn style -- this improves ALL charts, even plain matplotlib ones
 sns.set_style("whitegrid")
 
 # Load the data
-df = pd.read_csv("../data/sales_data.csv")
-customers = pd.read_csv("../data/customers.csv")
+df = pd.read_csv(DATA_DIR / "sales_data.csv")
+customers = pd.read_csv(DATA_DIR / "customers.csv")
 
 # ===========================================================================
 # Chart 1: Polished grouped bar chart with seaborn
@@ -38,9 +45,10 @@ plt.ylabel("Revenue ($)", fontsize=12)
 plt.legend(title="Category", fontsize=10, title_fontsize=11)
 plt.grid(axis="y", alpha=0.3)
 plt.tight_layout()
-plt.savefig("styled_bar_chart.png", dpi=150)
+output_path = OUTPUT_DIR / "styled_bar_chart.png"
+plt.savefig(output_path, dpi=150)
 plt.show()
-print("Chart saved as styled_bar_chart.png")
+print(f"Chart saved to {output_path}")
 
 # ===========================================================================
 # Chart 2: Styled scatter plot with seaborn
@@ -71,9 +79,10 @@ plt.xlabel("Number of Orders", fontsize=12)
 plt.ylabel("Total Amount Spent ($)", fontsize=12)
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig("styled_scatter_plot.png", dpi=150)
+output_path = OUTPUT_DIR / "styled_scatter_plot.png"
+plt.savefig(output_path, dpi=150)
 plt.show()
-print("Chart saved as styled_scatter_plot.png")
+print(f"Chart saved to {output_path}")
 
 # ===========================================================================
 # Chart 3: Demonstrating color palettes
@@ -111,6 +120,7 @@ plt.xlabel("Region", fontsize=12)
 plt.ylabel("Revenue ($)", fontsize=12)
 plt.grid(axis="y", alpha=0.3)
 plt.tight_layout()
-plt.savefig("styled_revenue_by_region.png", dpi=150)
+output_path = OUTPUT_DIR / "styled_revenue_by_region.png"
+plt.savefig(output_path, dpi=150)
 plt.show()
-print("Chart saved as styled_revenue_by_region.png")
+print(f"Chart saved to {output_path}")

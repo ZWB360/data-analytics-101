@@ -5,10 +5,15 @@ In this script, you'll learn how to select columns, filter rows,
 sort data, and count values.
 """
 
+from pathlib import Path
+
 import pandas as pd
 
+# Build the path relative to this script so it works from any terminal folder
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+
 # Load the sales data
-df = pd.read_csv("../data/sales_data.csv")
+df = pd.read_csv(DATA_DIR / "sales_data.csv")
 
 # -----------------------------------------------
 # Selecting specific columns

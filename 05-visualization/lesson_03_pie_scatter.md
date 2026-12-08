@@ -89,11 +89,19 @@ The `alpha` parameter is especially useful when you have many dots that overlap.
 
 ## Try It Yourself
 
-Run the script `lesson_03_pie_scatter.py` in this folder. It will:
+Run the script from the main course folder:
+
+```bash
+python 05-visualization/lesson_03_pie_scatter.py
+```
+
+*(You can also run `python lesson_03_pie_scatter.py` from inside `05-visualization/`.)*
+
+It will:
 
 1. Create a pie chart showing revenue share by product category
 2. Create a scatter plot showing the relationship between customer orders and spending
-3. Save both charts as PNG files
+3. Save both charts as PNG files in `05-visualization/lesson_outputs/`
 
 After running, try:
 - Adding `explode` to the pie chart to pull a slice out: `explode=(0.05, 0, 0)` (one value per slice)

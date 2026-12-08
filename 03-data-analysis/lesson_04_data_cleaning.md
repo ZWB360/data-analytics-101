@@ -131,18 +131,20 @@ df[df["date"] > "2024-01-01"]
 After cleaning, save your work to a new file so you don't overwrite the original:
 
 ```python
-df.to_csv("../data/sales_data_cleaned.csv", index=False)
+df.to_csv(DATA_DIR / "sales_data_cleaned.csv", index=False)
 ```
 
 The `index=False` part prevents pandas from adding an extra column of row numbers to the file. You almost always want to include this.
 
 ## Try It Out
 
-Run the script `lesson_04_data_cleaning.py` to walk through cleaning the sales data step by step:
+Run the script `lesson_04_data_cleaning.py` from the main course folder to walk through cleaning the sales data step by step:
 
+```bash
+python 03-data-analysis/lesson_04_data_cleaning.py
 ```
-python lesson_04_data_cleaning.py
-```
+
+*(You can also run `python lesson_04_data_cleaning.py` from inside `03-data-analysis/`.)*
 
 ## Key Takeaways
 

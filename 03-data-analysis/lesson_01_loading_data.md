@@ -39,8 +39,14 @@ import pandas as pd
 Then you load a CSV file using `pd.read_csv()`:
 
 ```python
-df = pd.read_csv("../data/sales_data.csv")
+from pathlib import Path
+import pandas as pd
+
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+df = pd.read_csv(DATA_DIR / "sales_data.csv")
 ```
+
+**Why `Path(__file__)`?** Instead of guessing which folder your terminal happens to be in, `Path(__file__).resolve()` finds the `data/` folder relative to the script itself. That means the lesson scripts work whether you run them from the main `data-analytics-101` folder, from inside `03-data-analysis/`, or using the VS Code Run button.
 
 This reads the file and stores the data in a variable called `df`. The `df` stands for **DataFrame**, which is the pandas name for a table of data. Think of a DataFrame as a spreadsheet living inside Python.
 
@@ -97,11 +103,13 @@ This gives you a complete overview: the number of rows, each column's name and t
 
 ## Putting It All Together
 
-Run the script `lesson_01_loading_data.py` to see all of these commands in action with the sales data. Open a terminal, navigate to this folder, and type:
+Run the script `lesson_01_loading_data.py` to see all of these commands in action with the sales data. From the main `data-analytics-101` folder in your terminal, run:
 
+```bash
+python 03-data-analysis/lesson_01_loading_data.py
 ```
-python lesson_01_loading_data.py
-```
+
+*(If your terminal is already inside `03-data-analysis/`, `python lesson_01_loading_data.py` works too.)*
 
 ## Key Takeaways
 

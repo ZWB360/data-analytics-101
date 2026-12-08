@@ -5,19 +5,27 @@
 # Replace the placeholder comments with your own code.
 #
 # Usage:
-#   python 03_project_template.py
+#   python 07-capstone/03_project_template.py
+#   (or run `python 03_project_template.py` from inside 07-capstone/)
 # ============================================================
+
+from pathlib import Path
 
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+ROOT_DIR = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT_DIR / "data"
+OUTPUT_DIR = Path(__file__).resolve().parent / "capstone_outputs"
+OUTPUT_DIR.mkdir(exist_ok=True)
+
 # ============================================================
 # STEP 1: Load your dataset
 # ============================================================
-# Replace the path with your chosen dataset
+# Replace the file name with your chosen dataset
 
-# df = pd.read_csv("../data/external/titanic.csv")
+# df = pd.read_csv(DATA_DIR / "external" / "titanic.csv")
 # print(f"Loaded {len(df)} rows and {len(df.columns)} columns")
 
 # ============================================================
@@ -63,17 +71,17 @@ sns.set_style("whitegrid")
 
 # Chart 1: ________________________________________________
 # Your code here
-# plt.savefig("chart_01.png", dpi=150)
+# plt.savefig(OUTPUT_DIR / "chart_01.png", dpi=150)
 # plt.show()
 
 # Chart 2: ________________________________________________
 # Your code here
-# plt.savefig("chart_02.png", dpi=150)
+# plt.savefig(OUTPUT_DIR / "chart_02.png", dpi=150)
 # plt.show()
 
 # Chart 3: ________________________________________________
 # Your code here
-# plt.savefig("chart_03.png", dpi=150)
+# plt.savefig(OUTPUT_DIR / "chart_03.png", dpi=150)
 # plt.show()
 
 # ============================================================
